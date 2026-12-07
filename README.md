@@ -1,6 +1,6 @@
 # 0010-slack — ¿Cómo funciona Slack?
 
-Curso de nivel medio · 9 mar 2027 · repo `patricioarmesto/0010-slack`.
+Curso de nivel medio · repo `patricioarmesto/0010-slack`.
 
 ## Qué se construye
 
